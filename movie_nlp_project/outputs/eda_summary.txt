@@ -1,0 +1,50 @@
+============================================================
+CORNELL MOVIE-DIALOGS CORPUS -- EDA SUMMARY
+============================================================
+Movies: 617
+Characters: 9,035
+Utterances (lines): 304,713
+Conversational exchanges: 83,097
+
+Top 15 genres by movie count:
+  drama         320
+  thriller      269
+  action        168
+  comedy        162
+  crime         147
+  romance       132
+  sci-fi        120
+  adventure     116
+  mystery       102
+  horror         99
+  fantasy        78
+  biography      25
+  war            23
+  history        21
+  animation      18
+
+Gender distribution (labeled characters only):
+  m: 2,049
+  f: 966
+  Unlabeled: 6,020
+
+Utterance word count: mean=10.54, median=7.0, max=556
+
+Top 15 most talkative characters:
+  DANTE           (m299): 537 lines
+  BEN             (m77): 489 lines
+  JOE             (m100): 472 lines
+  ALVY            (m243): 467 lines
+  ACE             (m289): 465 lines
+  ENID            (m72): 441 lines
+  MASON           (m295): 436 lines
+  NIXON           (m150): 434 lines
+  GITTES          (m296): 428 lines
+  ARLO            (m295): 425 lines
+  JOHN            (m588): 414 lines
+  HAROLD          (m82): 409 lines
+  GRADY           (m230): 398 lines
+  GEORGE          (m513): 394 lines
+  MARTHA          (m234): 390 lines
+
+Conversation length (# utterances): mean=3.67, median=3.0, max=89

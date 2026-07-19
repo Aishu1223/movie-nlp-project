@@ -1,0 +1,28 @@
+GENRE CLASSIFICATION RESULTS
+============================================================
+Train movies: 486, Test movies: 122
+Vocabulary size: 20000
+
+Micro F1: 0.662
+Macro F1: 0.596
+Hamming loss: 0.166
+
+Per-genre report:
+              precision    recall  f1-score   support
+
+       drama       0.81      0.76      0.79        75
+    thriller       0.72      0.80      0.75        54
+      action       0.64      0.48      0.55        29
+      comedy       0.62      0.65      0.63        31
+       crime       0.71      0.76      0.74        33
+     romance       0.62      0.45      0.52        29
+      sci-fi       0.69      0.50      0.58        18
+   adventure       0.43      0.33      0.38        18
+     mystery       1.00      0.26      0.42        19
+      horror       0.88      0.47      0.61        15
+
+   micro avg       0.71      0.62      0.66       321
+   macro avg       0.71      0.55      0.60       321
+weighted avg       0.72      0.62      0.65       321
+ samples avg       0.71      0.64      0.64       321
+
